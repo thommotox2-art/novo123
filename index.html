@@ -11,10 +11,13 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- CSP Meta Tag para Segurança -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; script-src 'self' 'unsafe-inline';">
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
@@ -71,7 +74,7 @@
                 <div class="sobre-text">
                     <h2 class="section-title">Apresentação</h2>
                     <h3>Transformando vidas através da <span>comunicação eficaz.</span></h3>
-                    <p>Olá, sou a Dra. Thomas Almeida. Com mais de uma década dedicada à fonoaudiologia, meu propósito é
+                    <p>Olá, sou o Dr. Thomas Almeida. Com mais de uma década dedicada à fonoaudiologia, meu propósito é
                         oferecer um atendimento que vai além do diagnóstico. Acredito que cada voz é única e merece ser
                         ouvida com clareza.</p>
                     <p>Minha abordagem combina técnicas baseadas em evidências com um olhar acolhedor, garantindo que o
@@ -154,7 +157,7 @@
                             <i class="fas fa-envelope"></i>
                             <div>
                                 <span>E-mail</span>
-                                <p>contato@drajuliana.com.br</p>
+                                <p>contato@drthomasalmeida.com.br</p>
                             </div>
                         </div>
 
@@ -167,7 +170,7 @@
                         </div>
                     </div>
 
-                    <form class="contato-form">
+                    <form class="contato-form" action="#" method="POST">
                         <input type="text" placeholder="Seu Nome completo" required>
                         <input type="email" placeholder="Seu melhor E-mail" required>
                         <select required>
@@ -188,7 +191,7 @@
     <footer>
         <div class="container footer-content">
             <div class="footer-brand">
-                <div class="logo"><span>Dra.</span> Juliana Silva</div>
+                <div class="logo"><span>Dr.</span> Thomas Almeida</div>
                 <p>Cuidando da sua voz e da sua comunicação com excelência.</p>
             </div>
             <div class="footer-links">
@@ -198,7 +201,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Dra. Juliana Silva - Todos os direitos reservados. Fonoaudióloga CRFa 12345.</p>
+            <p>&copy; 2026 Dr. Thomas Almeida - Todos os direitos reservados. Fonoaudiólogo CRFa 12345.</p>
         </div>
     </footer>
 </body>
